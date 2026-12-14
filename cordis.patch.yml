@@ -1,0 +1,4 @@
+- insert:
+    - id: win-admin
+      name: '@local/dsh-win-admin'
+      config: {}
